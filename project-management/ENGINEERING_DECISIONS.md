@@ -1,0 +1,17 @@
+# Engineering Decisions
+
+| ID | Decision | Status | Basis / alternatives / caveats |
+|---|---|---|---|
+| ED-001 | Use a hypothetical 30 kV source equivalent feeding a 30/6.6 kV substation and radial 6.6 kV pad feeders | Provisional | 5.5 kV was considered but is not selected as a nominal distribution level. Compare 6.6 kV with 11 kV and LV distribution after feeder lengths/load flow are established. No real utility point is implied. |
+| ED-002 | Use three modest well pads and a central utility/control building, with no ESP or large process compression | Provisional | Keeps the study within electrical distribution scope and avoids unsupported major loads. Duty/standby equipment will not be double counted. |
+| ED-003 | Use 400/230 V, 50 Hz LV basis | Provisional | Common IEC-oriented industrial basis; actual Algerian/project requirements must be confirmed. |
+| ED-004 | Apply 55°C equipment design temperature to electrical equipment within the Saharan decree scope | Confirmed legal design-basis input | Executive Decree 21-261 Article 53 states 55°C for electrical equipment and cathodic-protection systems for Saharan climate. Equipment derating and vendor compliance still require manufacturer data. This does not by itself define soil temperature or the cable ampacity case. |
+| ED-005 | Treat upstream source fault level as a study input | Open | Must be supplied by utility/operator for real design; vary in sensitivity study. |
+| ED-006 | Size main transformer at 250 kVA, pad transformers at 63 kVA, central transformer at 100 kVA | Provisional | Running demand is 158.5 kVA (63.4% main at nominal LV voltage); solved-current loadings are 67.0% main, 60.2% per pad and 53.8% central. DOL start screen indicates overload at the central 63 kVA option, so 100 kVA gives more start margin. Vendor data and growth review remain necessary. |
+| ED-007 | Use a radial 6.6 kV system with one feeder per area | Provisional | Simple and transparent for a small portfolio case; each feeder is a single point of failure. Do not claim N-1. A ring/alternate source is not justified until availability targets and process consequence data exist. |
+| ED-008 | Carry a 3× FLA current-limited soft-start concept for largest motors | Provisional | DOL screen is 137% of the 100 kVA central transformer for the 15 kW HVAC motor and 105% of each 63 kVA pad transformer for the 5.5 kW compressor. 3× FLA screen reduces these to about 82% and 73%. Confirm torque, start time, thermal duty and actual motor data with vendors. |
+
+| ED-009 | Use updated cable property data and transparent LV thermal sensitivity | Provisional | Prysmian R90/X and Nexans buried reference current/R20 values replace prior distributor/placeholder inputs. Simple 55°C soil sensitivity is not final ampacity. |
+| ED-010 | Carry NER as a 10 A resistive component and estimate cable charging separately | Provisional | 381 Ω / 38.1 kW; estimated total earth-fault vector magnitude about 10.63 A before other system capacitance. Confirm protection and resistor duty. |
+| ED-011 | Use a balanced iterative constant-PQ flow as the normal voltage screen | Provisional analytical method | Nine iterations; independent implementation agrees within 5 mV. Dynamic starting and phase imbalance remain excluded. |
+| ED-012 | Continue protection/earthing/hazard studies as philosophy-level pending actual-site inputs | Open pending data | No settings, Ex zones, touch/step acceptance, breaker rating, or availability result is claimed. |

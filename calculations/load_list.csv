@@ -1,0 +1,31 @@
+﻿Tag,Area,Description,Installed qty,Running qty,Rated kW (motor shaft; other electrical input),Voltage V,PF,Efficiency,Demand factor,Motor,Essential,Note
+PAD-01-WHCP,PAD-01,Wellhead controls and instrument panels,3,3,1.0,400,0.9,1.0,0.7,False,True,"Aggregate per three wellheads; diversified controls, not actuator simultaneous start"
+PAD-01-CIP,PAD-01,Chemical injection pump set,2,1,2.2,400,0.82,0.86,1.0,True,True,One duty plus one standby; 2.2 kW shaft rating
+PAD-01-IAC,PAD-01,Instrument air compressor set,2,1,5.5,400,0.84,0.88,1.0,True,True,One duty plus one standby; 5.5 kW shaft rating
+PAD-01-HVAC,PAD-01,Electrical/control shelter HVAC,2,1,7.5,400,0.88,0.9,1.0,True,True,One duty plus one standby; hot-climate vendor rating is a design requirement
+PAD-01-LGT,PAD-01,Area and task lighting,1,1,4.0,230,0.95,1.0,1.0,False,True,
+PAD-01-HTR,PAD-01,Instrument/shelter heat tracing,1,1,6.0,230,1.0,1.0,1.0,False,True,Provisional heat-trace allowance; confirm actual winter/minimum temperature
+PAD-01-SOCK,PAD-01,Maintenance socket outlets,1,1,8.0,230,0.9,1.0,0.3,False,False,Demand factor 0.30 assumed for intermittent use
+PAD-01-FGS,PAD-01,Fire and gas / telecom panels,1,1,1.2,230,0.9,1.0,1.0,False,True,
+PAD-02-WHCP,PAD-02,Wellhead controls and instrument panels,3,3,1.0,400,0.9,1.0,0.7,False,True,"Aggregate per three wellheads; diversified controls, not actuator simultaneous start"
+PAD-02-CIP,PAD-02,Chemical injection pump set,2,1,2.2,400,0.82,0.86,1.0,True,True,One duty plus one standby; 2.2 kW shaft rating
+PAD-02-IAC,PAD-02,Instrument air compressor set,2,1,5.5,400,0.84,0.88,1.0,True,True,One duty plus one standby; 5.5 kW shaft rating
+PAD-02-HVAC,PAD-02,Electrical/control shelter HVAC,2,1,7.5,400,0.88,0.9,1.0,True,True,One duty plus one standby; hot-climate vendor rating is a design requirement
+PAD-02-LGT,PAD-02,Area and task lighting,1,1,4.0,230,0.95,1.0,1.0,False,True,
+PAD-02-HTR,PAD-02,Instrument/shelter heat tracing,1,1,6.0,230,1.0,1.0,1.0,False,True,Provisional heat-trace allowance; confirm actual winter/minimum temperature
+PAD-02-SOCK,PAD-02,Maintenance socket outlets,1,1,8.0,230,0.9,1.0,0.3,False,False,Demand factor 0.30 assumed for intermittent use
+PAD-02-FGS,PAD-02,Fire and gas / telecom panels,1,1,1.2,230,0.9,1.0,1.0,False,True,
+PAD-03-WHCP,PAD-03,Wellhead controls and instrument panels,3,3,1.0,400,0.9,1.0,0.7,False,True,"Aggregate per three wellheads; diversified controls, not actuator simultaneous start"
+PAD-03-CIP,PAD-03,Chemical injection pump set,2,1,2.2,400,0.82,0.86,1.0,True,True,One duty plus one standby; 2.2 kW shaft rating
+PAD-03-IAC,PAD-03,Instrument air compressor set,2,1,5.5,400,0.84,0.88,1.0,True,True,One duty plus one standby; 5.5 kW shaft rating
+PAD-03-HVAC,PAD-03,Electrical/control shelter HVAC,2,1,7.5,400,0.88,0.9,1.0,True,True,One duty plus one standby; hot-climate vendor rating is a design requirement
+PAD-03-LGT,PAD-03,Area and task lighting,1,1,4.0,230,0.95,1.0,1.0,False,True,
+PAD-03-HTR,PAD-03,Instrument/shelter heat tracing,1,1,6.0,230,1.0,1.0,1.0,False,True,Provisional heat-trace allowance; confirm actual winter/minimum temperature
+PAD-03-SOCK,PAD-03,Maintenance socket outlets,1,1,8.0,230,0.9,1.0,0.3,False,False,Demand factor 0.30 assumed for intermittent use
+PAD-03-FGS,PAD-03,Fire and gas / telecom panels,1,1,1.2,230,0.9,1.0,1.0,False,True,
+CPF-HVAC,CENTRAL,Central control shelter HVAC set,2,1,15.0,400,0.88,0.9,1.0,True,True,One duty plus one standby
+CPF-WTR,CENTRAL,Utility water pump set,2,1,7.5,400,0.84,0.88,1.0,True,False,One duty plus one standby; non-process utility assumption
+CPF-UPS,CENTRAL,UPS and DC system input allowance,1,1,5.0,400,0.95,1.0,1.0,False,True,"Input allowance, not UPS output rating; conversion losses not vendor verified"
+CPF-LGT,CENTRAL,Building and perimeter lighting,1,1,8.0,230,0.95,1.0,1.0,False,True,
+CPF-SOCK,CENTRAL,Maintenance socket outlets,1,1,12.0,230,0.9,1.0,0.3,False,False,
+CPF-CTRL,CENTRAL,Control/network/telecom allowance,1,1,4.0,230,0.9,1.0,1.0,False,True,

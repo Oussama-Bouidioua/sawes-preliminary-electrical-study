@@ -1,0 +1,691 @@
+{
+  "status": "hypothetical preliminary study; not for construction",
+  "areas": {
+    "PAD-01": {
+      "connected_kw": 56.48294573643412,
+      "running_kw": 32.84147286821705,
+      "running_kvar": 14.395922829156643,
+      "running_kva": 35.858122291286676,
+      "running_pf": 0.9158726327451159
+    },
+    "PAD-02": {
+      "connected_kw": 56.48294573643412,
+      "running_kw": 32.84147286821705,
+      "running_kvar": 14.395922829156643,
+      "running_kva": 35.858122291286676,
+      "running_pf": 0.9158726327451159
+    },
+    "PAD-03": {
+      "connected_kw": 56.48294573643412,
+      "running_kw": 32.84147286821705,
+      "running_kvar": 14.395922829156643,
+      "running_kva": 35.858122291286676,
+      "running_pf": 0.9158726327451159
+    },
+    "CENTRAL": {
+      "connected_kw": 79.37878787878788,
+      "running_kw": 45.78939393939394,
+      "running_kvar": 22.454593039710325,
+      "running_kva": 50.998797494803874,
+      "running_pf": 0.8978524237568404
+    }
+  },
+  "totals": {
+    "connected_kw": 248.82762508809023,
+    "running_kw": 144.3138125440451,
+    "running_kvar": 65.64236152718026,
+    "running_kva": 158.54146497955298,
+    "running_pf": 0.9102591083200675,
+    "main_transformer_loading_pct": 63.416585991821194,
+    "iterative_main_transformer_loading_pct": 67.00570031633187,
+    "mv_cable_loss_kw": 0.09925173118623801,
+    "lv_cable_loss_kw": 1.5997899462080858,
+    "distribution_transformer_loss_kw": 2.566042891786866,
+    "main_transformer_loss_kw": 2.1091732593366745,
+    "all_estimated_losses_kw": 6.374257828517864
+  },
+  "mv_feeders": {
+    "PAD-01": {
+      "current_a": 3.1367722056831644,
+      "route_km": 0.8,
+      "drop_v": 2.86855934732943,
+      "drop_pct": 0.04346302041408227,
+      "loss_kw": 0.015774429680139392,
+      "load_flow_current_a": 3.3151435880538513,
+      "load_flow_loss_kw": 0.01761945178149343
+    },
+    "PAD-02": {
+      "current_a": 3.1367722056831644,
+      "route_km": 1.4,
+      "drop_v": 5.019978857826502,
+      "drop_pct": 0.07606028572464398,
+      "loss_kw": 0.027605251940243932,
+      "load_flow_current_a": 3.3163851068367585,
+      "load_flow_loss_kw": 0.030857139592166592
+    },
+    "PAD-03": {
+      "current_a": 3.1367722056831644,
+      "route_km": 2.0,
+      "drop_v": 7.171398368323575,
+      "drop_pct": 0.10865755103520569,
+      "loss_kw": 0.03943607420034847,
+      "load_flow_current_a": 3.3176285393548466,
+      "load_flow_loss_kw": 0.04411468977356823
+    },
+    "CENTRAL": {
+      "current_a": 4.46123779726852,
+      "route_km": 0.15,
+      "drop_v": 0.7564060526427362,
+      "drop_pct": 0.011460697767314185,
+      "loss_kw": 0.00598273439074345,
+      "load_flow_current_a": 4.707141994726259,
+      "load_flow_loss_kw": 0.006660450039009759
+    }
+  },
+  "lv_feeders": {
+    "PAD-01": {
+      "current_a": 51.75674139377222,
+      "route_km": 0.08,
+      "drop_v": 3.47178813735953,
+      "drop_pct": 0.8679470343398825,
+      "loss_kw": 0.3543814448199053,
+      "ampacity_screen_a": 108.18733752154178,
+      "ampacity_margin_a": 56.43059612776956,
+      "transformer_kva": 63.0,
+      "transformer_loading_pct": 56.91765443061377,
+      "transformer_drop_pct": 1.7648687764327182,
+      "transformer_loss_kw": 0.5961314641796015,
+      "load_flow_current_a": 54.69986920288854,
+      "load_flow_transformer_loading_pct": 60.15425563604765
+    },
+    "PAD-02": {
+      "current_a": 51.75674139377222,
+      "route_km": 0.08,
+      "drop_v": 3.47178813735953,
+      "drop_pct": 0.8679470343398825,
+      "loss_kw": 0.35464692569143624,
+      "ampacity_screen_a": 108.18733752154178,
+      "ampacity_margin_a": 56.43059612776956,
+      "transformer_kva": 63.0,
+      "transformer_loading_pct": 56.91765443061377,
+      "transformer_drop_pct": 1.7648687764327182,
+      "transformer_loss_kw": 0.5964432043832627,
+      "load_flow_current_a": 54.72035426280651,
+      "load_flow_transformer_loading_pct": 60.17678335958671
+    },
+    "PAD-03": {
+      "current_a": 51.75674139377222,
+      "route_km": 0.08,
+      "drop_v": 3.47178813735953,
+      "drop_pct": 0.8679470343398825,
+      "loss_kw": 0.3549129154213427,
+      "ampacity_screen_a": 108.18733752154178,
+      "ampacity_margin_a": 56.43059612776956,
+      "transformer_kva": 63.0,
+      "transformer_loading_pct": 56.91765443061377,
+      "transformer_drop_pct": 1.7648687764327182,
+      "transformer_loss_kw": 0.5967555421125108,
+      "load_flow_current_a": 54.74087089935496,
+      "load_flow_transformer_loading_pct": 60.1993458084136
+    },
+    "CENTRAL": {
+      "current_a": 73.61042365493057,
+      "route_km": 0.06,
+      "drop_v": 3.65901500284016,
+      "drop_pct": 0.91475375071004,
+      "loss_kw": 0.5358486602754016,
+      "ampacity_screen_a": 108.18733752154178,
+      "ampacity_margin_a": 34.57691386661121,
+      "transformer_kva": 100.0,
+      "transformer_loading_pct": 50.998797494803874,
+      "transformer_drop_pct": 1.6089777325119028,
+      "transformer_loss_kw": 0.7767126811114908,
+      "load_flow_current_a": 77.66784291298326,
+      "load_flow_transformer_loading_pct": 53.80986001582614
+    }
+  },
+  "voltage_profile": {
+    "PAD-01": {
+      "estimated_drop_pct": 4.964704322970892,
+      "estimated_lv_v": 380.14118270811645
+    },
+    "PAD-02": {
+      "estimated_drop_pct": 4.997301588281454,
+      "estimated_lv_v": 380.01079364687416
+    },
+    "PAD-03": {
+      "estimated_drop_pct": 5.029898853592016,
+      "estimated_lv_v": 379.88040458563194
+    },
+    "CENTRAL": {
+      "estimated_drop_pct": 4.823617672773466,
+      "estimated_lv_v": 380.70552930890614
+    }
+  },
+  "iterative_load_flow": {
+    "areas": {
+      "PAD-01": {
+        "voltage_pu": 0.9461949753810214,
+        "lv_v_ll": 378.47799015240855,
+        "deviation_from_nominal_v": -21.52200984759145,
+        "deviation_from_nominal_pct": -5.380502461897862,
+        "angle_deg": -2.6047163234531108,
+        "current_a": 54.69986920288854,
+        "iterations": 9
+      },
+      "PAD-02": {
+        "voltage_pu": 0.9458407587275313,
+        "lv_v_ll": 378.33630349101253,
+        "deviation_from_nominal_v": -21.66369650898747,
+        "deviation_from_nominal_pct": -5.415924127246867,
+        "angle_deg": -2.6001369244390635,
+        "current_a": 54.72035426280651,
+        "iterations": 9
+      },
+      "PAD-03": {
+        "voltage_pu": 0.9454862617902209,
+        "lv_v_ll": 378.1945047160884,
+        "deviation_from_nominal_v": -21.805495283911625,
+        "deviation_from_nominal_pct": -5.4513738209779055,
+        "angle_deg": -2.595554318003429,
+        "current_a": 54.74087089935496,
+        "iterations": 9
+      },
+      "CENTRAL": {
+        "voltage_pu": 0.9477593414999501,
+        "lv_v_ll": 379.10373659998004,
+        "deviation_from_nominal_v": -20.89626340001996,
+        "deviation_from_nominal_pct": -5.22406585000499,
+        "angle_deg": -2.459917235566946,
+        "current_a": 77.66784291298326,
+        "iterations": 9
+      }
+    },
+    "branch_current_pu": {
+      "PAD-01": 0.15158872420284009,
+      "PAD-02": 0.15164549406615851,
+      "PAD-03": 0.15170235143720226,
+      "CENTRAL": 0.21523944006330456
+    },
+    "common_current_pu": 0.6700570031633186,
+    "source_voltage_pu": 0.9745626941610747,
+    "iterations": 9,
+    "method": "balanced positive-sequence constant-PQ backward/forward sweep; series impedances only"
+  },
+  "ampacity_sensitivity": {
+    "method": "screen only: Iref*sqrt((90-Tsoil)/(90-20)); assumes reference burial geometry, soil resistivity and no grouping; not IEC 60287",
+    "soil_c_to_ampacity_a": {
+      "20": 153.0,
+      "30": 141.65047526520036,
+      "40": 129.30860097346303,
+      "50": 115.65712874082352,
+      "55": 108.18733752154178
+    }
+  },
+  "fault_screening": {
+    "source_30kv_3ph_ka": 4.811252243246882,
+    "main_transformer_z_ohm_6k6": 10.4544,
+    "source_z_ohm_6k6_magnitude": 0.17424,
+    "mv_3ph_ka_at_6k6_bus": 0.3585542854087903,
+    "lv_3ph_ka_by_area": {
+      "PAD-01": 1.3913665027683202,
+      "PAD-02": 1.38243846359811,
+      "PAD-03": 1.3735713920193,
+      "CENTRAL": 1.91703888560435
+    },
+    "mv_earth_fault_resistive_a": 10.0,
+    "mv_cable_capacitive_earth_fault_a_est": 3.6101148620353447,
+    "mv_earth_fault_total_a_est": 10.631694564700798,
+    "ner_resistance_ohm": 381.05117766515303,
+    "ner_resistive_duty_kw": 38.1051177665153,
+    "ner_energy_kj_at_assumed_duration": 381.051177665153
+  },
+  "cable_short_circuit_screening": {
+    "mv_35mm2_conductor_ka_1s_catalogue": 5.0,
+    "lv_50mm2_conductor_ka_1s_adiabatic_k143": 7.15
+  },
+  "motor_starting": {
+    "CENTRAL": {
+      "DOL_screen_6x": {
+        "motor_running_kva": 18.93939393939394,
+        "motor_start_kva": 113.63636363636365,
+        "area_start_kva": 137.2810332402986,
+        "transformer_loading_pct": 137.2810332402986,
+        "area_start_kw": 63.21363636363637,
+        "area_start_kvar": 121.86106131660726,
+        "main_transformer_loading_pct": 92.43403238601682,
+        "load_flow_voltage_by_area_v": {
+          "PAD-01": {
+            "voltage_pu": 0.9156759866325638,
+            "lv_v_ll": 366.2703946530255,
+            "deviation_from_nominal_v": -33.729605346974495,
+            "deviation_from_nominal_pct": -8.432401336743624,
+            "angle_deg": -2.7391983916570637,
+            "current_a": 56.522986459555156,
+            "iterations": 13
+          },
+          "PAD-02": {
+            "voltage_pu": 0.9153092541328014,
+            "lv_v_ll": 366.1237016531206,
+            "deviation_from_nominal_v": -33.87629834687942,
+            "deviation_from_nominal_pct": -8.469074586719856,
+            "angle_deg": -2.7343389740075477,
+            "current_a": 56.54563324917818,
+            "iterations": 13
+          },
+          "PAD-03": {
+            "voltage_pu": 0.9149422105879511,
+            "lv_v_ll": 365.9768842351804,
+            "deviation_from_nominal_v": -34.02311576481958,
+            "deviation_from_nominal_pct": -8.505778941204895,
+            "angle_deg": -2.729475934249079,
+            "current_a": 56.56831742467407,
+            "iterations": 13
+          },
+          "CENTRAL": {
+            "voltage_pu": 0.863107666560814,
+            "lv_v_ll": 345.2430666243256,
+            "deviation_from_nominal_v": -54.75693337567441,
+            "deviation_from_nominal_pct": -13.689233343918602,
+            "angle_deg": -0.5721313226312066,
+            "current_a": 229.57518675432775,
+            "iterations": 13
+          }
+        }
+      },
+      "soft_start_screen_3x": {
+        "motor_running_kva": 18.93939393939394,
+        "motor_start_kva": 56.81818181818183,
+        "area_start_kva": 81.91075995892302,
+        "transformer_loading_pct": 81.91075995892302,
+        "area_start_kw": 46.16818181818182,
+        "area_start_kvar": 67.65997032700807,
+        "main_transformer_loading_pct": 72.90889637612611,
+        "load_flow_voltage_by_area_v": {
+          "PAD-01": {
+            "voltage_pu": 0.9337237451962624,
+            "lv_v_ll": 373.489498078505,
+            "deviation_from_nominal_v": -26.510501921495006,
+            "deviation_from_nominal_pct": -6.6276254803737515,
+            "angle_deg": -2.5326263783948653,
+            "current_a": 55.430465017137685,
+            "iterations": 10
+          },
+          "PAD-02": {
+            "voltage_pu": 0.9333645216475378,
+            "lv_v_ll": 373.3458086590151,
+            "deviation_from_nominal_v": -26.65419134098488,
+            "deviation_from_nominal_pct": -6.66354783524622,
+            "angle_deg": -2.5279354105379945,
+            "current_a": 55.4517985132039,
+            "iterations": 10
+          },
+          "PAD-03": {
+            "voltage_pu": 0.9330050057650144,
+            "lv_v_ll": 373.2020023060058,
+            "deviation_from_nominal_v": -26.797997693994205,
+            "deviation_from_nominal_pct": -6.69949942349855,
+            "angle_deg": -2.5232410731821346,
+            "current_a": 55.4731658179416,
+            "iterations": 10
+          },
+          "CENTRAL": {
+            "voltage_pu": 0.9153336109598594,
+            "lv_v_ll": 366.13344438394375,
+            "deviation_from_nominal_v": -33.866555616056246,
+            "deviation_from_nominal_pct": -8.466638904014061,
+            "angle_deg": -1.3417843662341011,
+            "current_a": 129.16383367103546,
+            "iterations": 10
+          }
+        }
+      }
+    },
+    "PAD-01": {
+      "DOL_screen_6x": {
+        "motor_running_kva": 7.440476190476191,
+        "motor_start_kva": 44.642857142857146,
+        "area_start_kva": 66.34727802436353,
+        "transformer_loading_pct": 105.31313972121195,
+        "area_start_kw": 39.9843300110742,
+        "area_start_kvar": 52.945393140552866,
+        "main_transformer_loading_pct": 73.53373170405604,
+        "load_flow_voltage_by_area_v": {
+          "PAD-01": {
+            "voltage_pu": 0.9037483920728734,
+            "lv_v_ll": 361.49935682914935,
+            "deviation_from_nominal_v": -38.50064317085065,
+            "deviation_from_nominal_pct": -9.625160792712663,
+            "angle_deg": -1.5684241959407679,
+            "current_a": 105.96317283482499,
+            "iterations": 10
+          },
+          "PAD-02": {
+            "voltage_pu": 0.9345403190614735,
+            "lv_v_ll": 373.8161276245894,
+            "deviation_from_nominal_v": -26.1838723754106,
+            "deviation_from_nominal_pct": -6.54596809385265,
+            "angle_deg": -2.6438456951240705,
+            "current_a": 55.38203150587416,
+            "iterations": 10
+          },
+          "PAD-03": {
+            "voltage_pu": 0.9341812824052277,
+            "lv_v_ll": 373.67251296209105,
+            "deviation_from_nominal_v": -26.327487037908952,
+            "deviation_from_nominal_pct": -6.581871759477237,
+            "angle_deg": -2.639162052830353,
+            "current_a": 55.40331664590262,
+            "iterations": 10
+          },
+          "CENTRAL": {
+            "voltage_pu": 0.9364841696634977,
+            "lv_v_ll": 374.5936678653991,
+            "deviation_from_nominal_v": -25.406332134600916,
+            "deviation_from_nominal_pct": -6.351583033650229,
+            "angle_deg": -2.500285391595896,
+            "current_a": 78.60295564993976,
+            "iterations": 10
+          }
+        }
+      },
+      "soft_start_screen_3x": {
+        "motor_running_kva": 7.440476190476191,
+        "motor_start_kva": 22.321428571428573,
+        "area_start_kva": 45.93408630611167,
+        "transformer_loading_pct": 72.91124810493916,
+        "area_start_kw": 33.28790143964562,
+        "area_start_kvar": 31.6521073946389,
+        "main_transformer_loading_pct": 66.72654206786066,
+        "load_flow_voltage_by_area_v": {
+          "PAD-01": {
+            "voltage_pu": 0.9296879558450082,
+            "lv_v_ll": 371.8751823380033,
+            "deviation_from_nominal_v": -28.1248176619967,
+            "deviation_from_nominal_pct": -7.031204415499176,
+            "angle_deg": -2.0048535802469645,
+            "current_a": 71.31440427693983,
+            "iterations": 10
+          },
+          "PAD-02": {
+            "voltage_pu": 0.9411467425283601,
+            "lv_v_ll": 376.45869701134404,
+            "deviation_from_nominal_v": -23.541302988655957,
+            "deviation_from_nominal_pct": -5.885325747163989,
+            "angle_deg": -2.575075783553868,
+            "current_a": 54.99327475195782,
+            "iterations": 10
+          },
+          "PAD-03": {
+            "voltage_pu": 0.9407903742637264,
+            "lv_v_ll": 376.31614970549055,
+            "deviation_from_nominal_v": -23.683850294509455,
+            "deviation_from_nominal_pct": -5.9209625736273646,
+            "angle_deg": -2.5704515906497174,
+            "current_a": 55.01410602152221,
+            "iterations": 10
+          },
+          "CENTRAL": {
+            "voltage_pu": 0.9430757382354018,
+            "lv_v_ll": 377.2302952941607,
+            "deviation_from_nominal_v": -22.769704705839274,
+            "deviation_from_nominal_pct": -5.692426176459819,
+            "angle_deg": -2.433482675561029,
+            "current_a": 78.05356523396918,
+            "iterations": 10
+          }
+        }
+      }
+    },
+    "PAD-02": {
+      "DOL_screen_6x": {
+        "motor_running_kva": 7.440476190476191,
+        "motor_start_kva": 44.642857142857146,
+        "area_start_kva": 66.34727802436353,
+        "transformer_loading_pct": 105.31313972121195,
+        "area_start_kw": 39.9843300110742,
+        "area_start_kvar": 52.945393140552866,
+        "main_transformer_loading_pct": 73.53373170405604,
+        "load_flow_voltage_by_area_v": {
+          "PAD-01": {
+            "voltage_pu": 0.9348938585433281,
+            "lv_v_ll": 373.95754341733124,
+            "deviation_from_nominal_v": -26.042456582668763,
+            "deviation_from_nominal_pct": -6.5106141456671915,
+            "angle_deg": -2.6490679002404995,
+            "current_a": 55.36108823563688,
+            "iterations": 11
+          },
+          "PAD-02": {
+            "voltage_pu": 0.9032001045251311,
+            "lv_v_ll": 361.28004181005247,
+            "deviation_from_nominal_v": -38.71995818994753,
+            "deviation_from_nominal_pct": -9.679989547486883,
+            "angle_deg": -1.5410451662523221,
+            "current_a": 106.02749777001213,
+            "iterations": 11
+          },
+          "PAD-03": {
+            "voltage_pu": 0.9341760721649518,
+            "lv_v_ll": 373.67042886598074,
+            "deviation_from_nominal_v": -26.32957113401926,
+            "deviation_from_nominal_pct": -6.582392783504815,
+            "angle_deg": -2.6397038749346833,
+            "current_a": 55.40362565038305,
+            "iterations": 11
+          },
+          "CENTRAL": {
+            "voltage_pu": 0.9364789733473239,
+            "lv_v_ll": 374.59158933892957,
+            "deviation_from_nominal_v": -25.408410661070434,
+            "deviation_from_nominal_pct": -6.3521026652676085,
+            "angle_deg": -2.5008256941323275,
+            "current_a": 78.60339180047959,
+            "iterations": 11
+          }
+        }
+      },
+      "soft_start_screen_3x": {
+        "motor_running_kva": 7.440476190476191,
+        "motor_start_kva": 22.321428571428573,
+        "area_start_kva": 45.93408630611167,
+        "transformer_loading_pct": 72.91124810493916,
+        "area_start_kw": 33.28790143964562,
+        "area_start_kvar": 31.6521073946389,
+        "main_transformer_loading_pct": 66.72654206786066,
+        "load_flow_voltage_by_area_v": {
+          "PAD-01": {
+            "voltage_pu": 0.941501598436955,
+            "lv_v_ll": 376.600639374782,
+            "deviation_from_nominal_v": -23.39936062521798,
+            "deviation_from_nominal_pct": -5.849840156304494,
+            "angle_deg": -2.579830331694883,
+            "current_a": 54.97254755562472,
+            "iterations": 10
+          },
+          "PAD-02": {
+            "voltage_pu": 0.929284115917383,
+            "lv_v_ll": 371.7136463669532,
+            "deviation_from_nominal_v": -28.286353633046815,
+            "deviation_from_nominal_pct": -7.071588408261704,
+            "angle_deg": -1.9900497416775842,
+            "current_a": 71.34539544892752,
+            "iterations": 10
+          },
+          "PAD-03": {
+            "voltage_pu": 0.9407891456616279,
+            "lv_v_ll": 376.3156582646511,
+            "deviation_from_nominal_v": -23.68434173534888,
+            "deviation_from_nominal_pct": -5.92108543383722,
+            "angle_deg": -2.5705851912620643,
+            "current_a": 55.01417786593753,
+            "iterations": 10
+          },
+          "CENTRAL": {
+            "voltage_pu": 0.943074512865219,
+            "lv_v_ll": 377.22980514608764,
+            "deviation_from_nominal_v": -22.770194853912358,
+            "deviation_from_nominal_pct": -5.692548713478089,
+            "angle_deg": -2.433615925172793,
+            "current_a": 78.05366665173648,
+            "iterations": 10
+          }
+        }
+      }
+    },
+    "PAD-03": {
+      "DOL_screen_6x": {
+        "motor_running_kva": 7.440476190476191,
+        "motor_start_kva": 44.642857142857146,
+        "area_start_kva": 66.34727802436353,
+        "transformer_loading_pct": 105.31313972121195,
+        "area_start_kw": 39.9843300110742,
+        "area_start_kvar": 52.945393140552866,
+        "main_transformer_loading_pct": 73.53373170405604,
+        "load_flow_voltage_by_area_v": {
+          "PAD-01": {
+            "voltage_pu": 0.9348886367623923,
+            "lv_v_ll": 373.95545470495694,
+            "deviation_from_nominal_v": -26.044545295043065,
+            "deviation_from_nominal_pct": -6.511136323760765,
+            "angle_deg": -2.649611361935389,
+            "current_a": 55.361397452653506,
+            "iterations": 11
+          },
+          "PAD-02": {
+            "voltage_pu": 0.9345298870390008,
+            "lv_v_ll": 373.8119548156003,
+            "deviation_from_nominal_v": -26.188045184399698,
+            "deviation_from_nominal_pct": -6.5470112960999245,
+            "angle_deg": -2.644930978848713,
+            "current_a": 55.38264972751186,
+            "iterations": 11
+          },
+          "PAD-03": {
+            "voltage_pu": 0.9026508471143793,
+            "lv_v_ll": 361.0603388457517,
+            "deviation_from_nominal_v": -38.93966115424831,
+            "deviation_from_nominal_pct": -9.734915288562078,
+            "angle_deg": -1.5136329715722632,
+            "current_a": 106.09201484112532,
+            "iterations": 11
+          },
+          "CENTRAL": {
+            "voltage_pu": 0.9364737612852916,
+            "lv_v_ll": 374.58950451411664,
+            "deviation_from_nominal_v": -25.41049548588336,
+            "deviation_from_nominal_pct": -6.352623871470839,
+            "angle_deg": -2.5013675368269017,
+            "current_a": 78.60382927750345,
+            "iterations": 11
+          }
+        }
+      },
+      "soft_start_screen_3x": {
+        "motor_running_kva": 7.440476190476191,
+        "motor_start_kva": 22.321428571428573,
+        "area_start_kva": 45.93408630611167,
+        "transformer_loading_pct": 72.91124810493916,
+        "area_start_kw": 33.28790143964562,
+        "area_start_kvar": 31.6521073946389,
+        "main_transformer_loading_pct": 66.72654206786066,
+        "load_flow_voltage_by_area_v": {
+          "PAD-01": {
+            "voltage_pu": 0.9415003681153374,
+            "lv_v_ll": 376.60014724613495,
+            "deviation_from_nominal_v": -23.399852753865048,
+            "deviation_from_nominal_pct": -5.849963188466262,
+            "angle_deg": -2.579964235755669,
+            "current_a": 54.97261939193613,
+            "iterations": 10
+          },
+          "PAD-02": {
+            "voltage_pu": 0.941144283604739,
+            "lv_v_ll": 376.4577134418956,
+            "deviation_from_nominal_v": -23.542286558104422,
+            "deviation_from_nominal_pct": -5.885571639526106,
+            "angle_deg": -2.5753432882187215,
+            "current_a": 54.99341843265019,
+            "iterations": 10
+          },
+          "PAD-03": {
+            "voltage_pu": 0.9288798378555528,
+            "lv_v_ll": 371.5519351422211,
+            "deviation_from_nominal_v": -28.44806485777889,
+            "deviation_from_nominal_pct": -7.112016214444723,
+            "angle_deg": -1.9752332395663064,
+            "current_a": 71.37644723519428,
+            "iterations": 10
+          },
+          "CENTRAL": {
+            "voltage_pu": 0.9430732847971381,
+            "lv_v_ll": 377.22931391885527,
+            "deviation_from_nominal_v": -22.77068608114473,
+            "deviation_from_nominal_pct": -5.692671520286183,
+            "angle_deg": -2.433749455524582,
+            "current_a": 78.05376829305976,
+            "iterations": 10
+          }
+        }
+      }
+    }
+  },
+  "system": {
+    "frequency_hz": 50,
+    "source_voltage_kv": 30.0,
+    "mv_voltage_kv": 6.6,
+    "lv_voltage_v": 400,
+    "design_ambient_c": 55.0,
+    "source_fault_mva_3ph": 250.0,
+    "source_xr": 10.0,
+    "main_transformer_kva": 250.0,
+    "main_transformer_uk_pct": 6.0,
+    "main_transformer_p0_kw": 0.65,
+    "main_transformer_pk_kw": 3.25,
+    "pad_transformer_kva": 63.0,
+    "pad_transformer_uk_pct": 4.0,
+    "pad_transformer_p0_kw": 0.18,
+    "pad_transformer_pk_kw": 1.15,
+    "central_transformer_kva": 100.0,
+    "central_transformer_uk_pct": 4.0,
+    "central_transformer_p0_kw": 0.27,
+    "central_transformer_pk_kw": 1.75,
+    "ner_fault_a": 10.0,
+    "main_transformer_vector_group": "Dyn11",
+    "local_transformer_vector_group": "Dyn11",
+    "routes_km": {
+      "PAD-01": 0.8,
+      "PAD-02": 1.4,
+      "PAD-03": 2.0,
+      "CENTRAL": 0.15
+    },
+    "mv_cable_r_ohm_km_90c": 0.668,
+    "mv_cable_x_ohm_km": 0.12,
+    "mv_cable_size_mm2": 35,
+    "lv_cable_r_ohm_km_90c": 0.4935,
+    "lv_cable_x_ohm_km": 0.08,
+    "lv_cable_size_mm2": 50,
+    "lv_route_m": {
+      "PAD-01": 80,
+      "PAD-02": 80,
+      "PAD-03": 80,
+      "CENTRAL": 60
+    },
+    "lv_cable_base_ampacity_a_ground20c": 153.0,
+    "lv_soil_reference_c": 20.0,
+    "lv_soil_screen_c": [
+      20.0,
+      30.0,
+      40.0,
+      50.0,
+      55.0
+    ],
+    "mv_cable_base_ampacity_a": 145.0,
+    "mv_cable_ampacity_correction": 1.0,
+    "mv_cable_short_circuit_ka_1s": 5.0,
+    "lv_cable_adiabatic_k_a_sqrt_s_per_mm2": 143.0,
+    "mv_cable_capacitance_uF_km": 0.231,
+    "mv_cable_charging_current_a_phase_km_at_6_35kv": 0.461,
+    "ner_duration_s_assumed_for_energy_screen": 10.0
+  }
+}
